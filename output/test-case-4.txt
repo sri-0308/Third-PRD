@@ -1,0 +1,62 @@
+Enter student ID: 
+STU104
+Enter student name: 
+Sarikonda Srilakshmi
+Enter age: 
+22
+2
+
+Select Course
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+2
+
+Enter course choice: 
+1
+Enter Java marks: 
+70
+Enter SQL marks: 
+68
+Enter Aptitude marks: 
+72
+Enter attendance percentage: 
+70
+Enter fee paid: 
+20000
+==================================================
+                 CAMPUSTRACK
+==================================================
+        Simple Student Result Management System
+--------------------------------------------------
+Student ID          : STU104
+Student Name        : Sarikonda Srilakshmi
+Student Age         : 22
+Student Course      : BCA
+
+--------------- ACADEMIC DETAILS -----------------
+Java Marks          : 70
+SQL Marks           : 68
+Aptitude Marks      : 72
+Total Marks         : 210/300
+Average             : 70.00
+Academic Result     : PASSED
+Grade               : B
+
+--------------- ATTENDANCE DETAILS ---------------
+Attendance          : 70.00%
+Attendance Status   : SHORTAGE
+
+------------------ FEE DETAILS --------------------
+Semester Fee        : Rs.30000.00
+Fee Paid            : Rs.20000.00
+Fee Balance         : Rs.10000.00
+Fee Status          : PENDING
+
+---------------- FINAL STATUS ---------------------
+Semester Status     : SEMESTER NOT CLEARED
+
+Reasons:
+- Attendance is below 75%.
+- Semester fee is pending.
+==================================================
