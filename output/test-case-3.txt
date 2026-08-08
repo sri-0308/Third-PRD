@@ -1,59 +1,122 @@
+Test Case 3: Exact boundary values
 Enter student ID: 
-STU101
+STU103
 Enter student name: 
-Ananya Rao
+Aravindh
 Enter age: 
-20
+24
+Age accepted.
+Enter email: 
+aravindh@gmail.com
 2
 
 Select Course
 1. BCA
 2. B.Sc Computer Science
 3. B.E/B.Tech
+4. MCA
+5. Other
 2
 
 Enter course choice: 
+1
+Enter semester (1-8): 
 3
+Enter career goal: 
+Data Engineer
+
 Enter Java marks: 
-35
+40
+Java marks accepted.
 Enter SQL marks: 
-35
+40
+SQL marks accepted.
+Enter Web Technology marks: 
+40
+Web Technology marks accepted.
 Enter Aptitude marks: 
-35
-Enter attendance percentage: 
+40
+Aptitude marks accepted.
+Enter communication marks: 
+40
+Communication marks accepted.
+Enter total classes conducted: 
+100
+Enter classes attended: 
 75
-Enter fee paid: 
-50000
+How many assignment scores do you want to enter? 
+3
+Enter score for assignment 1 (0-10, -1 to finish): 
+5
+Assignment score accepted.
+Enter score for assignment 2 (0-10, -1 to finish): 
+5
+Assignment score accepted.
+Enter score for assignment 3 (0-10, -1 to finish): 
+5
+Assignment score accepted.
+Final payable fee: 35000.0
+Enter amount paid: 
+35000
 ==================================================
                  CAMPUSTRACK
 ==================================================
         Simple Student Result Management System
 --------------------------------------------------
-Student ID          : STU101
-Student Name        : Ananya Rao
-Student Age         : 20
-Student Course      : B.E/B.Tech
+Student ID               : STU103
+Student Name             : Aravindh
+Age                      : 24
+Email                    : aravindh@gmail.com
+Course                   : BCA
+Semester                 : 3
+Career Goal              : Data Engineer
 
---------------- ACADEMIC DETAILS -----------------
-Java Marks          : 35
-SQL Marks           : 35
-Aptitude Marks      : 35
-Total Marks         : 105/300
-Average             : 35.00
-Academic Result     : PASSED
-Grade               : D
+--------------- ACADEMIC SUMMARY -----------------
+Java Marks               : 40
+SQL Marks                : 40
+Web Technology Marks     : 40
+Aptitude Marks           : 40
+Communication Marks      : 40
+Total Marks              : 200/500
+Percentage               : 40.00%
+Academic Result          : PASSED
+Grade                    : D
 
---------------- ATTENDANCE DETAILS ---------------
-Attendance          : 75.00%
-Attendance Status   : SUFFICIENT
+--------------- ATTENDANCE SUMMARY ---------------
+Classes Conducted        : 100
+Classes Attended         : 75
+Attendance Percentage    : 75.00%
+Attendance Status        : REGULAR
 
------------------- FEE DETAILS --------------------
-Semester Fee        : Rs.50000.00
-Fee Paid            : Rs.50000.00
-Fee Balance         : Rs.0.00
-Fee Status          : CLEARED
+--------------- ASSIGNMENT SUMMARY ---------------
+Valid Assignments        : 3
+Assignment Total         : 15
+Assignment Average       : 5.00
+Assignment Status        : SATISFACTORY
+
+------------------ FEE SUMMARY --------------------
+Base Semester Fee        : Rs.35000.00
+Scholarship Percentage   : 0
+Scholarship Amount       : Rs.0.00
+Final Payable Fee        : Rs.35000.00
+Amount Paid              : Rs.35000.00
+Fee Balance              : Rs.0.00
+Fee Status               : PAID
 
 ---------------- FINAL STATUS ---------------------
-Semester Status     : SEMESTER CLEARED
+Semester Clearance       : CLEARED FOR NEXT SEMESTER
+
+---------------- FAILED CONDITIONS -------------------
+None
+
+---------------- RECOMMENDATIONS -------------------
+Maintain the current performance in the next semester.
 
 ==================================================
+
+Do you want to process another student? 
+1. Yes
+0. No
+Enter choice: 
+0
+Thank you for using CampusTrack.

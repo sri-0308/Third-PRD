@@ -1,59 +1,128 @@
+Test Case 1: All conditions passed
 Enter student ID: 
 STU101
 Enter student name: 
 Ananya Rao
 Enter age: 
 20
+Age accepted.
+Enter email: 
+ananya@gmail.com
 2
 
 Select Course
 1. BCA
 2. B.Sc Computer Science
 3. B.E/B.Tech
+4. MCA
+5. Other
 2
 
 Enter course choice: 
 3
+Enter semester (1-8): 
+4
+Enter career goal: 
+Become a Java backend developer
+
 Enter Java marks: 
-78
+88
+Java marks accepted.
 Enter SQL marks: 
-72
-Enter Aptitude marks: 
-65
-Enter attendance percentage: 
 82
-Enter fee paid: 
-50000
+SQL marks accepted.
+Enter Web Technology marks: 
+79
+Web Technology marks accepted.
+Enter Aptitude marks: 
+76
+Aptitude marks accepted.
+Enter communication marks: 
+80
+Communication marks accepted.
+Enter total classes conducted: 
+120
+Enter classes attended: 
+102
+How many assignment scores do you want to enter? 
+5
+Enter score for assignment 1 (0-10, -1 to finish): 
+8
+Assignment score accepted.
+Enter score for assignment 2 (0-10, -1 to finish): 
+9
+Assignment score accepted.
+Enter score for assignment 3 (0-10, -1 to finish): 
+7
+Assignment score accepted.
+Enter score for assignment 4 (0-10, -1 to finish): 
+8
+Assignment score accepted.
+Enter score for assignment 5 (0-10, -1 to finish): 
+9
+Assignment score accepted.
+Final payable fee: 47500.0
+Enter amount paid: 
+47500
 ==================================================
                  CAMPUSTRACK
 ==================================================
         Simple Student Result Management System
 --------------------------------------------------
-Student ID          : STU101
-Student Name        : Ananya Rao
-Student Age         : 20
-Student Course      : B.E/B.Tech
+Student ID               : STU101
+Student Name             : Ananya Rao
+Age                      : 20
+Email                    : ananya@gmail.com
+Course                   : B.E/B.Tech
+Semester                 : 4
+Career Goal              : Become a Java backend developer
 
---------------- ACADEMIC DETAILS -----------------
-Java Marks          : 78
-SQL Marks           : 72
-Aptitude Marks      : 65
-Total Marks         : 215/300
-Average             : 71.67
-Academic Result     : PASSED
-Grade               : B
+--------------- ACADEMIC SUMMARY -----------------
+Java Marks               : 88
+SQL Marks                : 82
+Web Technology Marks     : 79
+Aptitude Marks           : 76
+Communication Marks      : 80
+Total Marks              : 405/500
+Percentage               : 81.00%
+Academic Result          : PASSED
+Grade                    : A
 
---------------- ATTENDANCE DETAILS ---------------
-Attendance          : 82.00%
-Attendance Status   : SUFFICIENT
+--------------- ATTENDANCE SUMMARY ---------------
+Classes Conducted        : 120
+Classes Attended         : 102
+Attendance Percentage    : 85.00%
+Attendance Status        : REGULAR
 
------------------- FEE DETAILS --------------------
-Semester Fee        : Rs.50000.00
-Fee Paid            : Rs.50000.00
-Fee Balance         : Rs.0.00
-Fee Status          : CLEARED
+--------------- ASSIGNMENT SUMMARY ---------------
+Valid Assignments        : 5
+Assignment Total         : 41
+Assignment Average       : 8.00
+Assignment Status        : SATISFACTORY
+
+------------------ FEE SUMMARY --------------------
+Base Semester Fee        : Rs.50000.00
+Scholarship Percentage   : 5
+Scholarship Amount       : Rs.2500.00
+Final Payable Fee        : Rs.47500.00
+Amount Paid              : Rs.47500.00
+Fee Balance              : Rs.0.00
+Fee Status               : PAID
 
 ---------------- FINAL STATUS ---------------------
-Semester Status     : SEMESTER CLEARED
+Semester Clearance       : CLEARED FOR NEXT SEMESTER
+
+---------------- FAILED CONDITIONS -------------------
+None
+
+---------------- RECOMMENDATIONS -------------------
+Maintain the current performance in the next semester.
 
 ==================================================
+
+Do you want to process another student? 
+1. Yes
+0. No
+Enter choice: 
+0
+Thank you for using CampusTrack.

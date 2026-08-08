@@ -1,76 +1,126 @@
+Test Case 5: Assignment continue and break
 Enter student ID: 
 STU105
 Enter student name: 
-Sarikonda Srilakshmi
+Vani
 Enter age: 
-12
-Invalid age. Enter a value between 16 and 30.
-Enter age: 
-20
+29
+Age accepted.
+Enter email: 
+vani@gmail.com
 2
 
 Select Course
 1. BCA
 2. B.Sc Computer Science
 3. B.E/B.Tech
+4. MCA
+5. Other
 2
 
 Enter course choice: 
+3
+Enter semester (1-8): 
 7
-Invalid course choice. Enter a value from 1 to 3
-Enter course choice: 
-1
+Enter career goal: 
+Java Developer
+
 Enter Java marks: 
-110
-Invalid marks. Enter a value between 0 and 100.
-Enter Java marks: 
-75
-Enter SQL marks: 
 78
-Enter Aptitude marks: 
--1
-Invalid marks. Enter a value between 0 and 100.
-Enter Aptitude marks: 
+Java marks accepted.
+Enter SQL marks: 
+67
+SQL marks accepted.
+Enter Web Technology marks: 
 89
-Enter attendance percentage: 
--10
-Invalid attendance percentage. Enter a value between 0 and 100
-Enter attendance percentage: 
-80
-Enter fee paid: 
-20000
+Web Technology marks accepted.
+Enter Aptitude marks: 
+98
+Aptitude marks accepted.
+Enter communication marks: 
+67
+Communication marks accepted.
+Enter total classes conducted: 
+200
+Enter classes attended: 
+175
+How many assignment scores do you want to enter? 
+5
+Enter score for assignment 1 (0-10, -1 to finish): 
+8
+Assignment score accepted.
+Enter score for assignment 2 (0-10, -1 to finish): 
+15
+Invalid score. Assignment 2 skipped.
+Enter score for assignment 3 (0-10, -1 to finish): 
+6
+Assignment score accepted.
+Enter score for assignment 4 (0-10, -1 to finish): 
+-1
+Assignment entry completed early.
+Final payable fee: 47500.0
+Enter amount paid: 
+47500
 ==================================================
                  CAMPUSTRACK
 ==================================================
         Simple Student Result Management System
 --------------------------------------------------
-Student ID          : STU105
-Student Name        : Sarikonda Srilakshmi
-Student Age         : 20
-Student Course      : BCA
+Student ID               : STU105
+Student Name             : Vani
+Age                      : 29
+Email                    : vani@gmail.com
+Course                   : B.E/B.Tech
+Semester                 : 7
+Career Goal              : Java Developer
 
---------------- ACADEMIC DETAILS -----------------
-Java Marks          : 75
-SQL Marks           : 78
-Aptitude Marks      : 89
-Total Marks         : 242/300
-Average             : 80.67
-Academic Result     : PASSED
-Grade               : A
+--------------- ACADEMIC SUMMARY -----------------
+Java Marks               : 78
+SQL Marks                : 67
+Web Technology Marks     : 89
+Aptitude Marks           : 98
+Communication Marks      : 67
+Total Marks              : 399/500
+Percentage               : 79.80%
+Academic Result          : PASSED
+Grade                    : A
 
---------------- ATTENDANCE DETAILS ---------------
-Attendance          : 80.00%
-Attendance Status   : SUFFICIENT
+--------------- ATTENDANCE SUMMARY ---------------
+Classes Conducted        : 200
+Classes Attended         : 175
+Attendance Percentage    : 87.50%
+Attendance Status        : REGULAR
 
------------------- FEE DETAILS --------------------
-Semester Fee        : Rs.30000.00
-Fee Paid            : Rs.20000.00
-Fee Balance         : Rs.10000.00
-Fee Status          : PENDING
+--------------- ASSIGNMENT SUMMARY ---------------
+Valid Assignments        : 2
+Assignment Total         : 14
+Assignment Average       : 7.00
+Assignment Status        : SATISFACTORY
+
+------------------ FEE SUMMARY --------------------
+Base Semester Fee        : Rs.50000.00
+Scholarship Percentage   : 5
+Scholarship Amount       : Rs.2500.00
+Final Payable Fee        : Rs.47500.00
+Amount Paid              : Rs.47500.00
+Fee Balance              : Rs.0.00
+Fee Status               : PAID
 
 ---------------- FINAL STATUS ---------------------
-Semester Status     : SEMESTER NOT CLEARED
+Semester Clearance       : CLEARED FOR NEXT SEMESTER
 
-Reasons:
-- Semester fee is pending.
+---------------- FAILED CONDITIONS -------------------
+None
+
+---------------- RECOMMENDATIONS -------------------
+Maintain the current performance in the next semester.
+
 ==================================================
+
+Do you want to process another student? 
+1. Yes
+0. No
+Enter choice: 
+0
+Thank you for using CampusTrack.
+

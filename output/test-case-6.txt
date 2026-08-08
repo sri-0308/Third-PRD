@@ -1,0 +1,123 @@
+Test Case 6: No valid assignment entered
+Enter student ID: 
+STU106
+Enter student name: 
+Raju
+Enter age: 
+32
+Age accepted.
+Enter email: 
+raju@gmail.com
+2
+
+Select Course
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+4. MCA
+5. Other
+2
+
+Enter course choice: 
+2
+Enter semester (1-8): 
+2
+Enter career goal: 
+python
+
+Enter Java marks: 
+78
+Java marks accepted.
+Enter SQL marks: 
+89
+SQL marks accepted.
+Enter Web Technology marks: 
+90
+Web Technology marks accepted.
+Enter Aptitude marks: 
+76
+Aptitude marks accepted.
+Enter communication marks: 
+75
+Communication marks accepted.
+Enter total classes conducted: 
+120
+Enter classes attended: 
+95
+How many assignment scores do you want to enter? 
+3
+Enter score for assignment 1 (0-10, -1 to finish): 
+15
+Invalid score. Assignment 1 skipped.
+Enter score for assignment 2 (0-10, -1 to finish): 
+12
+Invalid score. Assignment 2 skipped.
+Enter score for assignment 3 (0-10, -1 to finish): 
+-1
+Assignment entry completed early.
+Final payable fee: 28500.0
+Enter amount paid: 
+28500
+==================================================
+                 CAMPUSTRACK
+==================================================
+        Simple Student Result Management System
+--------------------------------------------------
+Student ID               : STU106
+Student Name             : Raju
+Age                      : 32
+Email                    : raju@gmail.com
+Course                   : B.Sc Computer Science
+Semester                 : 2
+Career Goal              : python
+
+--------------- ACADEMIC SUMMARY -----------------
+Java Marks               : 78
+SQL Marks                : 89
+Web Technology Marks     : 90
+Aptitude Marks           : 76
+Communication Marks      : 75
+Total Marks              : 408/500
+Percentage               : 81.60%
+Academic Result          : PASSED
+Grade                    : A
+
+--------------- ATTENDANCE SUMMARY ---------------
+Classes Conducted        : 120
+Classes Attended         : 95
+Attendance Percentage    : 79.17%
+Attendance Status        : REGULAR
+
+--------------- ASSIGNMENT SUMMARY ---------------
+Valid Assignments        : 0
+Assignment Total         : 0
+Assignment Average       : 0.00
+Assignment Status        : NEEDS IMPROVEMENT
+
+------------------ FEE SUMMARY --------------------
+Base Semester Fee        : Rs.30000.00
+Scholarship Percentage   : 5
+Scholarship Amount       : Rs.1500.00
+Final Payable Fee        : Rs.28500.00
+Amount Paid              : Rs.28500.00
+Fee Balance              : Rs.0.00
+Fee Status               : PAID
+
+---------------- FINAL STATUS ---------------------
+Semester Clearance       : ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+- Assignment average is below 5%.
+- No valid assignment score was entered.
+
+---------------- RECOMMENDATIONS -------------------
+- Complete assignments consistently and maintain an average of at least 5.00.
+
+==================================================
+
+Do you want to process another student? 
+1. Yes
+0. No
+Enter choice: 
+0
+Thank you for using CampusTrack.

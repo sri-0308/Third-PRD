@@ -1,0 +1,122 @@
+Test Case 7: Ten-percent scholarship
+Enter student ID: 
+STU107
+Enter student name: 
+Srinu
+Enter age: 
+34
+Age accepted.
+Enter email: 
+srinu@gmail.com
+2
+
+Select Course
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+4. MCA
+5. Other
+2
+
+Enter course choice: 
+4
+Enter semester (1-8): 
+2
+Enter career goal: 
+Java Developer
+
+Enter Java marks: 
+100
+Java marks accepted.
+Enter SQL marks: 
+98
+SQL marks accepted.
+Enter Web Technology marks: 
+99
+Web Technology marks accepted.
+Enter Aptitude marks: 
+98
+Aptitude marks accepted.
+Enter communication marks: 
+97
+Communication marks accepted.
+Enter total classes conducted: 
+120
+Enter classes attended: 
+115
+How many assignment scores do you want to enter? 
+3
+Enter score for assignment 1 (0-10, -1 to finish): 
+8
+Assignment score accepted.
+Enter score for assignment 2 (0-10, -1 to finish): 
+9
+Assignment score accepted.
+Enter score for assignment 3 (0-10, -1 to finish): 
+10
+Assignment score accepted.
+Final payable fee: 40500.0
+Enter amount paid: 
+40500
+==================================================
+                 CAMPUSTRACK
+==================================================
+        Simple Student Result Management System
+--------------------------------------------------
+Student ID               : STU107
+Student Name             : Srinu
+Age                      : 34
+Email                    : srinu@gmail.com
+Course                   : MCA
+Semester                 : 2
+Career Goal              : Java Developer
+
+--------------- ACADEMIC SUMMARY -----------------
+Java Marks               : 100
+SQL Marks                : 98
+Web Technology Marks     : 99
+Aptitude Marks           : 98
+Communication Marks      : 97
+Total Marks              : 492/500
+Percentage               : 98.40%
+Academic Result          : PASSED
+Grade                    : A+
+
+--------------- ATTENDANCE SUMMARY ---------------
+Classes Conducted        : 120
+Classes Attended         : 115
+Attendance Percentage    : 95.83%
+Attendance Status        : REGULAR
+
+--------------- ASSIGNMENT SUMMARY ---------------
+Valid Assignments        : 3
+Assignment Total         : 27
+Assignment Average       : 9.00
+Assignment Status        : SATISFACTORY
+
+------------------ FEE SUMMARY --------------------
+Base Semester Fee        : Rs.45000.00
+Scholarship Percentage   : 10
+Scholarship Amount       : Rs.4500.00
+Final Payable Fee        : Rs.40500.00
+Amount Paid              : Rs.40500.00
+Fee Balance              : Rs.0.00
+Fee Status               : PAID
+
+---------------- FINAL STATUS ---------------------
+Semester Clearance       : CLEARED FOR NEXT SEMESTER
+
+---------------- FAILED CONDITIONS -------------------
+None
+
+---------------- RECOMMENDATIONS -------------------
+Maintain the current performance in the next semester.
+
+==================================================
+
+Do you want to process another student? 
+1. Yes
+0. No
+Enter choice: 
+0
+Thank you for using CampusTrack.
